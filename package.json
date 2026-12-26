@@ -1,0 +1,27 @@
+{
+  "name": "big-ass-year",
+  "version": "1.0.0",
+  "description": "MCP server: plan your year with 1 big challenge, 6 mini adventures and 4 habits, ask Claude what's coming up, and see it all on one page.",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": { "big-ass-year": "dist/server.js" },
+  "scripts": {
+    "build": "tsc -p .",
+    "prepare": "npm run build",
+    "add-to-claude": "node scripts/add-to-claude.mjs",
+    "test": "npm run build && node --test \"test/*.test.mjs\""
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["mcp", "claude", "model-context-protocol", "calendar", "goals", "habits", "yearly-planning"],
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/bagel-fat-one": "^5.0.0",
+    "@fontsource/familjen-grotesk": "^5.0.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3"
+  }
+}
